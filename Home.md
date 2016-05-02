@@ -3,8 +3,8 @@
 Open your ChestShop.
 
 # Installation
-1.  Drop it into your /plugins folder.
-2.  Restart your server.
+1.  Drop it into your servers plugin folder
+2.  Restart or reload your server
 
 # How to open your chest shop
 
@@ -14,7 +14,7 @@ Open your ChestShop.
 2. Put items you want to sell into the chest
 ![Put items you want to sell into the chest box](https://github.com/Skyladd/ChestShop/blob/master/Images/Screenshot_2016-05-02-14-07-16.png)
 
-3. Place a sign next to the chest, the sign can be +1 block away in any direction
+3. Place a sign next to or on the chest, the sign can be 1 block away in any direction
 
   **You must follow the following format**
   
@@ -27,7 +27,7 @@ Open your ChestShop.
   `  
 4. You do not need to include "$" in the price
 
-5. The item names are not case sensitive, but for items such as birch logs you will need to include the meta data for the item example log:2
+5. The item names are not case sensitive, but for items such as birch logs you will need to include the meta data for the item example.. log:2
 
 ![Locate a sign next to Chest](https://github.com/Skyladd/ChestShop/blob/master/Images/Screenshot_2016-05-02-14-06-36.png)
 
