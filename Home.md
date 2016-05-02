@@ -22,7 +22,7 @@
   | 1 | Blank(You must not write anything) |
   | 2 | Number you want to sell per one transaction |
   | 3 | Price |
-  | 4 | Item Name Or Item ID |
+  | 4 | Item ID |
   
 
 4❱ You do not need to include "$" in the price
