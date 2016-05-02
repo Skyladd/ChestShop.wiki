@@ -23,7 +23,7 @@
   | 2 | Number you want to sell per one transaction |
   | 3 | Price |
   | 4 | Item Name Or Item ID |
-  `  
+
 4❱ You do not need to include "$" in the price
 
 5❱ The item names are not case sensitive, but for items such as birch logs you will need to include the meta data for the item example.. log:2
