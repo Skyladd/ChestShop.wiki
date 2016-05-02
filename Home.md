@@ -33,3 +33,10 @@
 
 ![Buying from shop](https://github.com/Skyladd/ChestShop/blob/master/Images/Screenshot_2016-05-02-14-53-28.png)
 3. Tap or right click the sign in order to buy from another players shop
+
+# Permissions
+
+  | Line No. | Value |
+  | :------: | :---: |
+  | 1 | chestshop.creative | | Allows stocking shops in creative mode |
+  | 2 | chestshop.manager | | Allows breaking and opening others shops |
