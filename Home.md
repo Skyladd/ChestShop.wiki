@@ -2,6 +2,7 @@
 
 # Installation
 1❱  Drop it into your servers plugin folder
+
 2❱  Restart or reload your server
 
 # How to open your chest shop
