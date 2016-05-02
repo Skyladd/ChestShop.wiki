@@ -35,11 +35,9 @@
 3. Tap or right click the sign in order to buy from another players shop
 
 # Permissions
-1. sdf
+1. These permissions are given to OP players by default
 
-  | Line No. | Value |
+  | Permission | Description |
   | :------: | :---: |
-  | 1 | Blank(You must not write anything) |
-  | 2 | Number you want to sell per one transaction |
-  | 3 | Price |
-  | 4 | Item ID |
+  | chestshop.creative | Allows stocking shops in creative mode |
+  | chestshop.manager | Allows breaking and opening others shops |
