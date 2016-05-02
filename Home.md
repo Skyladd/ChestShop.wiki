@@ -1,6 +1,4 @@
-# ChestShop
-
-Open your ChestShop.
+# ChestShop Wiki
 
 # Installation
 1.  Drop it into your servers plugin folder
