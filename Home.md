@@ -1,4 +1,4 @@
-# ChestShop
+1. 1. 1. 1. 1. 1. 1. 1. 1. 1. * 1. # ChestShop
 
 Open your ChestShop.
 
@@ -31,6 +31,6 @@ Open your ChestShop.
 
 ![Locate a sign next to Chest](https://github.com/Skyladd/ChestShop/blob/master/Images/Screenshot_2016-05-02-14-06-36.png)
 
-# How to purchase from others' chest shop
+# How to purchase from other players chest shops
 
-1. Only tap the sign
+1. Tap or right click the sign
