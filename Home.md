@@ -12,7 +12,7 @@ Open your ChestShop.
 ![Locate a chest box](https://github.com/Skyladd/ChestShop/blob/master/Images/Screenshot_2016-05-02-14-33-30.png)
 
 2. Put items you want to sell into the chest
-![Put items you want to sell into the chest box](https://dl.dropboxusercontent.com/s/rf60dfcp7oghds8/pic2.jpg)
+![Put items you want to sell into the chest box](https://github.com/Skyladd/ChestShop/blob/master/Images/Screenshot_2016-05-02-14-07-16.png)
 
 3. Locate a sign next to the chest
 
