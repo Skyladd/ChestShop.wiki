@@ -5,6 +5,8 @@
 
 2.  Restart or reload your server
 
+3. Download a pre-built phar file [here](https://drive.google.com/open?id=0B9EFuluan--kUjcwZTJlQmZfUG8)
+
 # How to open your chest shop
 
 1. Place a chest or a trapped chest
