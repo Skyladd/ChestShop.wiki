@@ -1,8 +1,35 @@
-Welcome to the ChestShop wiki!
+# ChestShop
 
-Below you will find a simple tutorial on how to use the plugin
+Open your ChestShop.
 
-***
+# Installation
+1.  Drop it into your /plugins folder.
+2.  Restart your server.
 
-This is the basic formatting for the signs
-![](https://github.com/Skyladd/ChestShop/blob/master/Images/Screenshot_2016-05-02-14-05-19.png?raw=true)
+# How to open your chest shop
+
+1. Locate a chest
+![Locate a chest box](https://dl.dropboxusercontent.com/s/p6oh22ipybt103q/pic1.jpg)
+
+2. Put items you want to sell into the chest
+![Put items you want to sell into the chest box](https://dl.dropboxusercontent.com/s/rf60dfcp7oghds8/pic2.jpg)
+
+3. Locate a sign next to the chest
+
+  **You must follow the following format**
+  
+  | Line No. | Value |
+  | :------: | :---: |
+  | 1 | Blank(You must not write anything) |
+  | 2 | Number you want to sell per one transaction |
+  | 3 | Price |
+  | 4 | Item Name Or Item ID |
+  `  
+  
+4. The item names are not case sensitive, but for items such as birch logs you will need to include the meta data for the item example ### log:2
+
+![Locate a sign next to Chest](https://dl.dropboxusercontent.com/s/zfe7a3v1tf8s9w6/pic3.jpg)
+
+# How to purchase from others' chest shop
+
+1. Only tap the sign
