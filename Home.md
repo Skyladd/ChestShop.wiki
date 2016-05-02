@@ -29,6 +29,6 @@
 
 ![Locate a sign next to Chest](https://github.com/Skyladd/ChestShop/blob/master/Images/Screenshot_2016-05-02-14-06-36.png)
 
-6. Tap or right click the sign in order to buy from another players shop
+6 Tap or right click the sign in order to buy from another players shop
 
-![Buying from shop](https://github.com/Skyladd/ChestShop/blob/master/Images/Screenshot_2016-05-02-14-49-24.png)
+![Buying from shop](https://github.com/Skyladd/ChestShop/blob/master/Images/Screenshot_2016-05-02-14-53-28.png)
