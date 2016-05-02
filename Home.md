@@ -24,7 +24,7 @@
   | 3 | Price |
   | 4 | Item ID |
   
-***
+# Buying and extra info
 
 1. You do not need to include "$" in the price
 
@@ -35,5 +35,3 @@
 3. Tap or right click the sign in order to buy from another players shop
 
 ![Buying from shop](https://github.com/Skyladd/ChestShop/blob/master/Images/Screenshot_2016-05-02-14-53-28.png)
-
-4.
