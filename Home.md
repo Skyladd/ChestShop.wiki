@@ -26,7 +26,7 @@ Open your ChestShop.
   | 4 | Item Name Or Item ID |
   `  
   
-4. The item names are not case sensitive, but for items such as birch logs you will need to include the meta data for the item example ### log:2
+4. The item names are not case sensitive, but for items such as birch logs you will need to include the meta data for the item example log:2
 
 ![Locate a sign next to Chest](https://dl.dropboxusercontent.com/s/zfe7a3v1tf8s9w6/pic3.jpg)
 
