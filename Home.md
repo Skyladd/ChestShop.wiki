@@ -24,13 +24,14 @@
   | 3 | Price |
   | 4 | Item ID |
   
+***
 
-4. You do not need to include "$" in the price
+1. You do not need to include "$" in the price
 
-5. The item names are not case sensitive, but for items such as birch logs you will need to include the meta data for the item example.. log:2
+2. The item names are not case sensitive, but for items such as birch logs you will need to include the meta data for the item example.. log:2
 
 ![Locate a sign next to Chest](https://github.com/Skyladd/ChestShop/blob/master/Images/Screenshot_2016-05-02-14-06-36.png)
 
-*  6 Tap or right click the sign in order to buy from another players shop
+3. Tap or right click the sign in order to buy from another players shop
 
 ![Buying from shop](https://github.com/Skyladd/ChestShop/blob/master/Images/Screenshot_2016-05-02-14-53-28.png)
