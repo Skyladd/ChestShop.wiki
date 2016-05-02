@@ -38,5 +38,7 @@
 
   | Line No. | Value |
   | :------: | :---: |
-  | 1 | chestshop.creative | | Allows stocking shops in creative mode |
-  | 2 | chestshop.manager | | Allows breaking and opening others shops |
+  | 1 | Blank(You must not write anything) |
+  | 2 | Number you want to sell per one transaction |
+  | 3 | Price |
+  | 4 | Item ID |
