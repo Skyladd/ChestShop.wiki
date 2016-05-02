@@ -12,10 +12,10 @@
 1. Place a chest or a trapped chest
 ![Locate a chest box](https://github.com/Skyladd/ChestShop/blob/master/Images/Screenshot_2016-05-02-14-33-30.png)
 
-2. Put items you want to sell into the chest
+2. Put items you want to sell into a chest
 ![Put items you want to sell into the chest box](https://github.com/Skyladd/ChestShop/blob/master/Images/Screenshot_2016-05-02-14-07-16.png)
 
-3. Place a sign next to or on the chest, the sign can be 1 block away in any direction
+3. Place a sign next to or on a chest, the sign can be 1 block away in any direction
 
   **You must follow the following format**
   
@@ -31,9 +31,11 @@
 1. You do not need to include "$" in the price
 
 ![Locate a sign next to Chest](https://github.com/Skyladd/ChestShop/blob/master/Images/Screenshot_2016-05-02-14-06-36.png)
+
 2. The item names are not case sensitive, but for items such as birch logs you will need to include the meta data for the item example.. log:2
 
 ![Buying from shop](https://github.com/Skyladd/ChestShop/blob/master/Images/Screenshot_2016-05-02-14-53-28.png)
+
 3. Tap or right click the sign in order to buy from another players shop
 
 # Permissions
