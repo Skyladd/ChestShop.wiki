@@ -1,4 +1,4 @@
-1. 1. 1. 1. 1. 1. 1. 1. 1. 1. * 1. # ChestShop
+# ChestShop
 
 Open your ChestShop.
 
