@@ -8,7 +8,7 @@ Open your ChestShop.
 
 # How to open your chest shop
 
-1. Locate a chest
+1. Locate a chest or a trapped chest
 ![Locate a chest box](https://github.com/Skyladd/ChestShop/blob/master/Images/Screenshot_2016-05-02-14-33-30.png)
 
 2. Put items you want to sell into the chest
