@@ -14,7 +14,7 @@ Open your ChestShop.
 2. Put items you want to sell into the chest
 ![Put items you want to sell into the chest box](https://github.com/Skyladd/ChestShop/blob/master/Images/Screenshot_2016-05-02-14-07-16.png)
 
-3. Place a sign next to the chest
+3. Place a sign next to the chest, the sign can be +1 block away in any direction
 
   **You must follow the following format**
   
