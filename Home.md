@@ -35,8 +35,8 @@
 3. Tap or right click the sign in order to buy from another players shop
 
 # Permissions
+1. sdf
 
-***
   | Line No. | Value |
   | :------: | :---: |
   | 1 | Blank(You must not write anything) |
