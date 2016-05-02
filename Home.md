@@ -41,3 +41,11 @@
   | :------: | :---: |
   | chestshop.creative | Allows stocking shops in creative mode |
   | chestshop.manager | Allows breaking and opening others shops |
+
+# Dependencies
+
+1. This plugin depends on [MassiveEconomy](https://forums.pocketmine.net/plugins/massiveeconomy.864/) to work
+
+2. More economy plugins may be supported in the future
+
+3. This plugin is still in development, please report any issues [here](https://github.com/Skyladd/ChestShop/issues/new)
